@@ -297,7 +297,7 @@ __metadata:
     "@types/jest": "npm:^30.0.0"
     jest: "npm:^30.5.2"
     react: "npm:^19.3.1"
-    semantic-release: "npm:^26.0.1"
+    semantic-release: "npm:^26.0.2"
     ts-jest: "npm:^29.4.15"
     typescript: "npm:^5.9.3"
     valtio: "npm:^2.3.2"
@@ -4636,7 +4636,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@semantic-release/core@npm:^1.0.0-beta.13":
+"@semantic-release/core@npm:^1.0.0":
   version: 1.0.0
   resolution: "@semantic-release/core@npm:1.0.0"
   dependencies:
@@ -19523,12 +19523,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"semantic-release@npm:^26.0.1":
-  version: 26.0.1
-  resolution: "semantic-release@npm:26.0.1"
+"semantic-release@npm:^26.0.2":
+  version: 26.0.2
+  resolution: "semantic-release@npm:26.0.2"
   dependencies:
     "@semantic-release/commit-analyzer": "npm:^14.0.0-beta.4"
-    "@semantic-release/core": "npm:^1.0.0-beta.13"
+    "@semantic-release/core": "npm:^1.0.0"
     "@semantic-release/github": "npm:^12.0.0"
     "@semantic-release/npm": "npm:^14.0.0-beta.2"
     "@semantic-release/release-notes-generator": "npm:^15.0.0-beta.3"
@@ -19542,7 +19542,7 @@ __metadata:
     yargs: "npm:^18.0.0"
   bin:
     semantic-release: bin/semantic-release.js
-  checksum: 10c0/e67275c662adc0009921332e7d58adc85525990c54caf518937ea559cad8684bc500fc907cfbf24e1aad679706e6eea494c3029f1b000c925f9ca71c39cd5edc
+  checksum: 10c0/46be58e47d8425e247f9a82966d78fe88f8398b15bd077ac086ea438446476deb69b51924383cc158401994b0a5c72bd1f534a803a5ee70e57f3841079120d0d
   languageName: node
   linkType: hard
 
